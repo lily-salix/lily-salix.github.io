@@ -1,0 +1,49 @@
+/* Global Theming */
+* {
+    font-family: "Gill Sans", sans-serif
+}
+html {
+    background-color:rgb(251, 230, 255);
+}
+
+/* Modular Classes */
+body {
+    width: 600px;
+    margin: 0 auto;
+    background-color: #e6b7ff;
+    padding: 0 20px 20px 20px; /* top right bottom left */
+    border: 5px solid #eecfff;
+}
+h1 {
+  margin: 0;
+  padding: 20px 0;
+  color: #8100c1;
+  text-shadow: 3px 3px 1px #6400b53b;
+}
+p, li {
+    font-size: 15px;
+    line-height: 1.75;
+    letter-spacing: 1px;
+}
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
+
+/* Custom Classes */
+.title-purple {
+    text-align: center;
+    font-size: 35px;
+    background-color: #d37bf3;
+}
+.subtitle-purple {
+    text-align: center;
+    background-color: #daa3fe;
+    padding: 10px;
+    margin: 10px 0;
+}
+.default-text {
+    padding: 10px;
+    margin: 10px 0;
+}
