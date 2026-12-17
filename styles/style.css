@@ -1,12 +1,13 @@
 /* Global Theming */
-
 html {
-    background-color:rgb(251, 230, 255);
+    height:100%
 }
 
 /* Modifying Existing Classes */
 body {
     font-family: "Gill Sans", sans-serif;
+    background-color:rgb(251, 230, 255);
+    height:100%;
 }
 p {
     font-size: 15px;
@@ -51,6 +52,7 @@ img {
     margin: 0px auto;
     padding: 45px 0;
     width:  100%;
+    height: 100%;
 }
 .column1 {
     float:left; 
@@ -58,6 +60,7 @@ img {
     padding: 0;
     background-color:rgb(246, 201, 255);
     width:41%;
+    height:100%;
 }
 .columnSpace {
     float:left; 
