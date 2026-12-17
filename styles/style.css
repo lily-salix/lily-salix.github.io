@@ -80,11 +80,9 @@ img {
     width:57%;
 }
 .navbar {
-    display: block;
-    text-align: left;
     list-style: none;
-    padding: 0 0;
-    margin: 0 0; 
+    padding: 0;
+    margin: 0; 
     overflow: hidden;
     background-color: #b643cd;
     position: fixed;
