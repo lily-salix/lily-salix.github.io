@@ -15,13 +15,13 @@ body {
     height:100%;
 }
 p {
-    font-size: 15px;
+    font-size: 4.7vmin; /* Used to be 15px, instead changed to viewport min, denoting min of height or width*/
     line-height: 1.75;
     letter-spacing: 1px;
     padding: 0px 5px;
 }
 li {
-    font-size: 15px;
+    font-size: 4.7vmin;
     line-height: 1.75;
     letter-spacing: 1px;
 }
@@ -37,7 +37,7 @@ img {
     margin: 0;
     padding: 10px 0;
     text-align: center;
-    font-size: 35px;
+    font-size: 11vmin; /* Used to be 35px */
     background-color: #d37bf3;
     color: #8100c1;
     text-shadow: 3px 3px 1px #6400b53b;
@@ -46,6 +46,7 @@ img {
     margin: 0;
     padding: 10px 0;
     text-align: center;
+    font-size: 5vmin;
     background-color: #daa3fe;
     color: #400060;
     text-shadow: 3px 3px 1px #6400b521;
